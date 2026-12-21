@@ -1,0 +1,64 @@
+USER: hello
+BOT:  Hi there! What would you like to talk about?
+
+USER: hii
+BOT:  Hello! How can I help you today?
+
+USER: good morning
+BOT:  Hi there! What would you like to talk about?
+
+USER: bye
+BOT:  Goodbye! Have a productive day.
+
+USER: goodbye
+BOT:  Goodbye! Have a productive day.
+
+USER: thanks
+BOT:  You're welcome!
+
+USER: thx
+BOT:  Happy to help.
+
+USER: what is your name
+BOT:  I'm WelBot, a small Python chatbot built for this assignment.
+
+USER: who are you
+BOT:  I'm WelBot, a small Python chatbot built for this assignment.
+
+USER: help
+BOT:  I can discuss greetings, your name, study, Python, projects, interviews, career planning, time, and general help.
+
+USER: what can you do
+BOT:  I can discuss greetings, your name, study, Python, projects, interviews, career planning, time, and general help.
+
+USER: study tips
+BOT:  Try a focused 25-minute study block, write a small summary, then solve one practical question. What subject are you studying?
+
+USER: Python
+BOT:  Python is a beginner-friendly language. Start with variables, conditions, loops, functions, and small projects.
+
+USER: project ideas
+BOT:  Choose a project that solves one clear problem. Build a small working version first, then add validation, tests, and documentation.
+
+USER: interview preparation
+BOT:  Prepare a short introduction, revise fundamentals, and practise explaining one project: its goal, design, challenges, and testing.
+
+USER: career advice
+BOT:  For a fresher role, keep a focused portfolio, tailor your resume to each role, and practise explaining your projects clearly.
+
+USER: fresher jobs
+BOT:  For a fresher role, keep a focused portfolio, tailor your resume to each role, and practise explaining your projects clearly.
+
+USER: what time is it
+BOT:  I don't have access to a live clock in this local demo, but your device shows the current time.
+
+USER: weather
+BOT:  I don't have live weather access in this offline version. Please check a trusted weather service for current conditions.
+
+USER: motivate me
+BOT:  Progress comes from consistent small steps. Pick one task you can finish in the next 20 minutes.
+
+USER: quantum banana submarine
+BOT:  Got it — for quantum banana submarine, start with the core concepts, then practise with small questions.
+
+Executed 21 distinct sample inputs; history entries: 42

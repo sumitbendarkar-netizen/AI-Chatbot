@@ -1,0 +1,172 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hello",
+        "hi",
+        "hey",
+        "good morning",
+        "good evening",
+        "hii"
+      ],
+      "responses": [
+        "Hello! How can I help you today?",
+        "Hi there! What would you like to talk about?"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "bye",
+        "goodbye",
+        "see you",
+        "talk later"
+      ],
+      "responses": [
+        "Goodbye! Have a productive day.",
+        "See you later. Take care!"
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "thanks",
+        "thank you",
+        "thx",
+        "appreciate it"
+      ],
+      "responses": [
+        "You're welcome!",
+        "Happy to help."
+      ]
+    },
+    {
+      "tag": "name",
+      "patterns": [
+        "what is your name",
+        "who are you",
+        "your name"
+      ],
+      "responses": [
+        "I'm WelBot, a small Python chatbot built for this assignment."
+      ]
+    },
+    {
+      "tag": "help",
+      "patterns": [
+        "help",
+        "what can you do",
+        "show options",
+        "commands"
+      ],
+      "responses": [
+        "I can discuss greetings, your name, study, Python, projects, interviews, career planning, time, and general help."
+      ]
+    },
+    {
+      "tag": "study",
+      "patterns": [
+        "study tips",
+        "how to study",
+        "learning plan",
+        "prepare for exam"
+      ],
+      "responses": [
+        "Try a focused 25-minute study block, write a small summary, then solve one practical question. What subject are you studying?"
+      ]
+    },
+    {
+      "tag": "python",
+      "patterns": [
+        "python",
+        "learn python",
+        "python beginner",
+        "python programming"
+      ],
+      "responses": [
+        "Python is a beginner-friendly language. Start with variables, conditions, loops, functions, and small projects."
+      ]
+    },
+    {
+      "tag": "projects",
+      "patterns": [
+        "project ideas",
+        "my project",
+        "build project",
+        "portfolio project"
+      ],
+      "responses": [
+        "Choose a project that solves one clear problem. Build a small working version first, then add validation, tests, and documentation."
+      ]
+    },
+    {
+      "tag": "interview",
+      "patterns": [
+        "interview",
+        "interview preparation",
+        "job interview",
+        "technical round"
+      ],
+      "responses": [
+        "Prepare a short introduction, revise fundamentals, and practise explaining one project: its goal, design, challenges, and testing."
+      ]
+    },
+    {
+      "tag": "career",
+      "patterns": [
+        "career",
+        "job search",
+        "fresher jobs",
+        "career advice"
+      ],
+      "responses": [
+        "For a fresher role, keep a focused portfolio, tailor your resume to each role, and practise explaining your projects clearly."
+      ]
+    },
+    {
+      "tag": "time",
+      "patterns": [
+        "what time",
+        "current time",
+        "time now"
+      ],
+      "responses": [
+        "I don't have access to a live clock in this local demo, but your device shows the current time."
+      ]
+    },
+    {
+      "tag": "weather",
+      "patterns": [
+        "weather",
+        "is it raining",
+        "temperature"
+      ],
+      "responses": [
+        "I don't have live weather access in this offline version. Please check a trusted weather service for current conditions."
+      ]
+    },
+    {
+      "tag": "motivation",
+      "patterns": [
+        "motivate me",
+        "feeling stuck",
+        "encourage me"
+      ],
+      "responses": [
+        "Progress comes from consistent small steps. Pick one task you can finish in the next 20 minutes."
+      ]
+    },
+    {
+      "tag": "contact",
+      "patterns": [
+        "contact support",
+        "contact you",
+        "email address"
+      ],
+      "responses": [
+        "This demo has no connected support mailbox. Please use the contact details supplied by your organisation."
+      ]
+    }
+  ]
+}
